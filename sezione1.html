@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sezione 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin(); checkBlock('sezione1');">
+  <div class="container">
+    <h2>Sezione 1 - Domande</h2>
+
+    <label>1. Qual è la capitale della Francia?</label>
+    <input type="text" id="q1" />
+
+    <label>2. Quanto fa 2 + 2?</label>
+    <input type="text" id="q2" />
+
+    <button id="submit-btn" onclick="checkAnswers('sezione1')">Invia</button>
+    <p id="error" class="error"></p>
+    <p id="timer" class="info"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

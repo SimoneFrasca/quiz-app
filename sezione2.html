@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sezione 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin(); checkPrevious('sezione1'); checkBlock('sezione2');">
+  <div class="container">
+    <h2>Sezione 2 - Storia</h2>
+    <p>Albert Einstein è noto per aver formulato la teoria della relatività. È una figura centrale nella fisica moderna.</p>
+
+    <label>1. Chi ha formulato la teoria della relatività?</label>
+    <input type="text" id="q1" />
+
+    <button id="submit-btn" onclick="checkAnswers('sezione2')">Invia</button>
+    <p id="error" class="error"></p>
+    <p id="timer" class="info"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0066cc">
+    <title>Benvenuto</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Benvenuti alla nuova edizione della caccia al tesoro!</h1>
+        <p>
+            Anche quest’anno i nostri autori si sono sbizzarriti con nuove idee e giochi coinvolgenti. Ma prima di
+            iniziare, vi chiediamo di leggere attentamente il regolamento. È uno strumento importante per tutti: perché
+            sì, è un gioco… ma anche il gioco ha bisogno delle sue regole.
+
+            Qualche regola semplice (tranquilli, non serve una laurea in giurisprudenza):<br><br>
+            1. <b>Gioco = divertimento</b>, ma anche rispetto. La caccia è prima di tutto un’attività ludica, ma anche
+            un’esperienza sociale. Ci aspettiamo quindi un comportamento corretto: tra compagni di squadra, verso le
+            altre squadre e verso di
+            noi organizzatori. Lo sappiamo, a volte potreste volerci tirare qualcosa… ma contate fino a dieci: si
+            scherza! Detto questo, ci teniamo molto che il gioco sia pulito e rispettoso. <br>
+            ➤ No a comportamenti scorretti,<br>
+            ➤ No a voci false per screditare gli altri (o noi),<br>
+            ➤ No a furbate fuori dallo spirito del gioco.<br><br>
+            2. <b>Niente proprietà private.</b> Nessuna prova vi chiederà di entrare in proprietà private. Se lo fate,
+            state sbagliando.<br><br>
+            3. <b>Chi rompe paga.</b> L’organizzazione non si assume responsabilità per danni a oggetti o persone.<br><br>
+            4. <b>Se vi fate male...</b> Anche qui, ci dispiace, ma non ci riteniamo responsabili per eventuali
+            infortuni (avete firmato il modulo di scarico responsabilità, vero?). Comunque, le prove sono pensate per
+            essere sicure. Se non fate cose strane, non vi fate male.<br><br>
+            5. <b>Avete fatto il pieno?</b> Potete usare per spostarvi qualsiasi mezzo: auto, moto, scooter, bicicletta,
+            monopattino elettrico, nave, aereo, elicottero, Space Shuttle... (e ovviamente le gambe, sfaticati)<br><br>
+            6. <b>Si chiama caccia al tesoro...</b> Quindi se siete in cerca di un indizio non venite subito a dirci che
+            non lo trovate (altrimenti si chiamerebbe "il tesoro è lì"). In due edizioni non è mai successo che un
+            indizio è andato perso, perciò aguzzate la vista.<br><br>
+            7. <b>Quest'anno si va digital!</b> Parte della caccia si svolgerà tramite una piattaforma online. Il link
+            che vi è stato fornito è personale: tenetelo a portata di mano, vi servirà per molte prove. La regola base è
+            semplice: ✔️ LA RISPOSTA CORRETTA È UNA SOLA. Finché non la inserite, non potete andare avanti. Niente
+            scuse, niente bug:Se il quiz non vi fa proseguire, c’è solo una spiegazione: avete sbagliato risposta. È
+            frustrante? Forse. Ma vi evitiamo file chilometriche e discussioni inutili. Fidatevi, è meglio così P.S.:
+            visto che vi servirà un dispositivo mobile per tutta la caccia, assicuratevi di averlo carico<br><br>
+            Buon divertimento, e che vinca il migliore!<br><br>
+
+            *Eventuali riferimenti a personaggi, luoghi ed eventi sono in parte reali e in parte frutto della fantasia
+            degli autori.
+        <p>
+        <p>Inserisci nome utente e password</p>
+        <input type="text" id="username" placeholder="Nome utente (es. squadra_1)">
+        <input type="password" id="password" placeholder="Password (es. psw_squadra_1)">
+        <button onclick="login()">Accedi</button>
+        <p id="login-error" class="error"></p>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", function () {
+            navigator.serviceWorker.register("sw.js").then(
+                function (registration) {
+                console.log("Service Worker registrato con successo:", registration.scope);
+                },
+                function (err) {
+                console.log("Registrazione Service Worker fallita:", err);
+                }
+            );
+            });
+        }
+    </script>
+</body>
+
+</html>
